@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Document to Excel</title>
+  <input type="file" id="cameraInput" accept="image/*" capture="environment">
+
+<input type="file" id="multiImages" accept="image/*" multiple>
+
+<button id="exportPDF">Export PDF</button>
+
+<!-- PDF Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <input type="text" id="searchBox" placeholder="Search...">
+
+<button id="addColumn">+ Add Column</button>
+
+<button id="deleteColumn">Delete Column</button>
+
+<button id="saveData">Save</button>
+
+<button id="loadData">Load</button>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- SheetJS -->
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+<!-- OCR -->
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+</head>
+<div id="dropZone">
+    📂 Image ko yahan Drag & Drop karein
+</div>
+
+<br>
+
+<button id="exportCSV">Export CSV</button>
+
+<button id="themeBtn">🌙 Dark / Light</button>
+<body>
+
+<div class="container">
+
+<h1>📄 AI Document To Excel</h1>
+
+<p>Upload any document image and convert it into an editable Excel sheet.</p>
+
+<input type="file"
+id="imageInput"
+accept="image/*">
+
+<br><br>
+
+<button id=fillTable(result.data.text);>
+  
+🔍 Scan Document
+</button>
+
+<button id="downloadBtn">
+⬇ Download Excel
+</button>
+
+<br><br>
+
+<div id="loading"></div>
+
+<div id="previewBox">
+
+<img id="preview">
+
+</div>
+
+<h2>Editable Excel Table</h2>
+
+<table id="excelTable">
+
+<thead>
+
+<tr>
+
+<th contenteditable="true">Column 1</th>
+
+<th contenteditable="true">Column 2</th>
+
+<th contenteditable="true">Column 3</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td contenteditable="true"></td>
+
+<td contenteditable="true"></td>
+
+<td contenteditable="true"></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<br>
+
+<button id="addRow">
++ Add Row
+</button>
+
+<button id="deleteRow">
+Delete Last Row
+</button>
+
+</div>
+  <div class="progressBox">
+    <div id="progressBar"></div>
+</div>
+
+<p id="tableInfo">
+Rows: 0 | Columns: 0
+</p>
+
+<button id="undoBtn">Undo</button>
+
+<button id="redoBtn">Redo</button>
+
+<button id="printBtn">Print</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
